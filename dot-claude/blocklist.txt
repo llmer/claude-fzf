@@ -1,0 +1,69 @@
+# Commands to ignore (prefix match)
+# One per line, # for comments
+
+# git noise
+git add
+git commit
+git status
+git diff
+git log
+git push
+git pull
+git fetch
+git branch
+git checkout
+git stash
+git rebase
+git merge
+git cherry-pick
+
+# filesystem basics
+ls
+cd
+pwd
+cat
+echo
+mkdir
+rm
+mv
+cp
+touch
+chmod
+chown
+
+# file inspection
+head
+tail
+wc
+which
+type
+file
+stat
+
+# search/explore (claude boilerplate)
+find
+grep
+rg
+tree
+awk
+sed
+sort
+uniq
+xargs
+cut
+tr
+diff
+less
+more
+
+# misc
+date
+whoami
+hostname
+env
+export
+source
+true
+false
+test
+[
